@@ -1,0 +1,9 @@
+{
+  "targets": [
+    { "name": "Google", "type": "http", "address": "https://www.google.com" },
+    { "name": "GitHub API", "type": "http", "address": "https://api.github.com" },
+    { "name": "Cloudflare (HTTPS)", "type": "http", "address": "https://1.1.1.1" },
+    { "name": "Cloudflare DNS (TCP 53)", "type": "ping", "address": "1.1.1.1:53" },
+    { "name": "CUPS local", "type": "ping", "address": "127.0.0.1:631" }
+  ]
+}

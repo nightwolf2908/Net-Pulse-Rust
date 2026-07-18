@@ -1,0 +1,44 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+*.exp
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# === Rust / Cargo ===
+/target
+**/target
+Cargo.lock
+
+# Backups que deja rustfmt a veces
+**/*.rs.bk
+
+# === Editores / IDEs ===
+.vscode/
+.idea/
+*.iml
+
+# === Sistema operativo ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Variables de entorno / secretos ===
+.env
+.env.local
+
+# === Logs ===
+*.log
