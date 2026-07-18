@@ -140,6 +140,4 @@ cargo test
 Incluye pruebas unitarias de validación del archivo de configuración
 (`config.rs`): rechazo de listas vacías, parseo válido, etc.
 
-## 📄 Licencia
 
-MIT
